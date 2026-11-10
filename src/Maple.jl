@@ -11,7 +11,7 @@ include("side.jl")
 @exportalltypes
 
 # export functions manually
-export encodeMap, loadMap, encodeSide, loadSide, entityMap, getRoomByName, getSideName, getPreferredType
+export encodeMap, loadMap, encodeSide, loadSide, entityMap, getRoomByName, getSideName, getPreferredType, decodeAllMaps
 export @pardef, @kwproxy, @mapdef, @valueequals
 
 end
