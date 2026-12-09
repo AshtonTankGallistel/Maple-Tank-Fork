@@ -5,6 +5,7 @@ module Maple
 include("attributetypes.jl")
 include("macros.jl")
 include("map_coder.jl")
+include("map_recoder.jl")
 include("metadata.jl")
 include("side.jl")
 
