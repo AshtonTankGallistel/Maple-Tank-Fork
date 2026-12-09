@@ -216,6 +216,12 @@ function decodeAllMaps(maps::String, output::String)
   end
 end
 
+#string is the map directory position, output is the position/name of the resulting file
+function recodeMap(map::String, output::String)
+  mapJson = readdir(map) #would add safety checks but statistically no one else is ever using this. sry!
+  parsedMap = JSON.parse(mapJson)
+  encodeMap(parsedMap, output)
+
 function populateEncodeKeyNames!(d::Dict{String, Any}, seen::Set{String})
   name = d["__name"]
   push!(seen, name)
