@@ -1,5 +1,7 @@
 using JSON
 
+include("map.jl")
+
 @fieldproxy struct DecodedElement
   name::String
   attributes::Dict{String, Any}
