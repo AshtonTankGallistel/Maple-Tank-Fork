@@ -221,6 +221,7 @@ function recodeMap(map::String, output::String)
   mapJson = readdir(map) #would add safety checks but statistically no one else is ever using this. sry!
   parsedMap = JSON.parse(mapJson)
   encodeMap(parsedMap, output)
+end
 
 function populateEncodeKeyNames!(d::Dict{String, Any}, seen::Set{String})
   name = d["__name"]
