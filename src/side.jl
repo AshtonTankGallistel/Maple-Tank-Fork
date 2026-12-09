@@ -1,4 +1,4 @@
-include("map.jl")
+#include("map.jl")
 
 @valueequals mutable struct Side
     map::Map
